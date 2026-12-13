@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280">
+<title>LANTERN LINE — Hold the Last Bridge at Floodrise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="brand">
+      <div id="game-title">◆ LANTERN LINE</div>
+      <div id="game-subtitle">Hold the Last Bridge at Floodrise</div>
+    </div>
+    <div id="mission-banner">
+      <div id="mission-title">Mission 1 · The Last Bridge</div>
+      <div id="mission-objective">Rout the raiders</div>
+    </div>
+    <div id="round-box">
+      <div id="round-label">ROUND 1 · WARDEN PHASE</div>
+      <div id="flood-label">≈ Flood level 1 — river rising</div>
+    </div>
+  </header>
+
+  <div id="turn-strip">
+    <span id="turn-strip-label">TURN ORDER →</span>
+    <div id="turn-chips"></div>
+  </div>
+
+  <main id="middle">
+    <section id="board-wrap">
+      <canvas id="board" width="812" height="552"></canvas>
+      <div id="overlay" class="hidden"></div>
+    </section>
+    <aside id="panel">
+      <div id="objective-card" class="card">
+        <div class="card-title">⚑ OBJECTIVE</div>
+        <div id="objective-text"></div>
+        <div id="forces-line"></div>
+        <div id="flood-gauge"></div>
+      </div>
+      <div id="unit-card" class="card">
+        <div class="card-title">SELECTED WARDEN</div>
+        <div id="unit-body">Click a warden to move and fight.</div>
+      </div>
+      <div id="forecast-card" class="card">
+        <div class="card-title">⚔ DAMAGE FORECAST</div>
+        <div id="forecast-body">Select a warden, then click a red-ringed raider.</div>
+      </div>
+      <div id="legend-card" class="card">
+        <div class="card-title">HOW THE RIVER FIGHTS</div>
+        <div class="legend-row"><span class="sw move"></span>Blue = move range <span class="sw atk"></span>Red dashes = weapon range</div>
+        <div class="legend-row">◆ Lantern light <b>+15 HIT</b> · darkness <b>−15</b> · stalls = cover</div>
+        <div class="legend-row">≈ Flood rises every 2 rounds — low quays drown first</div>
+      </div>
+    </aside>
+  </main>
+
+  <footer id="bottombar">
+    <div id="log-box">
+      <div class="card-title">BATTLE LOG</div>
+      <div id="log-lines"></div>
+    </div>
+    <div id="buttons">
+      <button id="btn-attack" class="btn primary">⚔ ATTACK</button>
+      <button id="btn-ability" class="btn">✦ ABILITY <small>[1]</small></button>
+      <button id="btn-wait" class="btn">WAIT <small>[W]</small></button>
+      <button id="btn-undo" class="btn">UNDO MOVE</button>
+      <button id="btn-end" class="btn end">END TURN ▶ <small>[E]</small></button>
+      <button id="btn-help" class="btn small">? HELP</button>
+      <button id="btn-missions" class="btn small">MISSIONS</button>
+    </div>
+  </footer>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
